@@ -2,6 +2,8 @@
 
 Welcome to the WikiTest wiki!
 
+# Acta de Constitución del Proyecto
+
 | **Finalidad del Proyecto:** Describir el fin último, propósito general, u objetivo de nivel superior por el cual se ejecuta el proyecto, mencionando el enlace con programas, portafolios o estrategias de la organización.|
 |:------------------------------------------------------------------------------------------------------|
 | Facilitar el estudio de señales para los estudiantes y profesores de carreras relacionadas a la salud.|
