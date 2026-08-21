@@ -19,3 +19,8 @@ Facilitar el estudio de señales para los estudiantes y profesores de carreras r
 | Límites y factores condicionantes que afectan a la ejecución del proyecto. |
 | :------------------------------------------------------------------------- |
 | No interactuamos con las máquinas de salud.                                |
+
+## Designación del Director de Proyecto:
+| Escribir el nombre del Director de Proyecto (Project Manager) asignado, su responsabilidad y su nivel de autoridad.                          |
+| :------------------------------------------------------------------------------------------------------------------------------------------- |
+| El director del proyecto, Mateo Astudillo, estará encargado de organizar tiempos y entregables; además de la comunicación entre interesados. |
