@@ -2,7 +2,4 @@
 
 Welcome to the WikiTest wiki!
 
-| Left Align | Center Align | Right Align |
-| :--------- | :----------: | ----------: |
-| Text       |     Text     |        Text |
-| More Text  |  More Text   |   More Text |
+| Finalidad del Proyecto: Describir el fin último, propósito general, u objetivo de nivel superior por el cual se ejecuta el proyecto, mencionando el enlace con programas, portafolios o estrategias de la organización. |
