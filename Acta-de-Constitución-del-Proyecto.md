@@ -11,6 +11,11 @@ Facilitar el estudio de señales para los estudiantes y profesores de carreras r
 | 3. Protección y seguridad:                               |
 
 ## Necesidades del Cliente:
-| Motivo, problema o deseo que impulse el trabajo del proyecto.                                                 |
-| :-------------------------------------------------------------------------------------------------------------|
-|Los estudiantes de carreras de salud deben poder visualizar los datos, tanto como poder dar de alta los mismos.|
+| Motivo, problema o deseo que impulse el trabajo del proyecto.                                                   |
+| :-------------------------------------------------------------------------------------------------------------- |
+| Los estudiantes de carreras de salud deben poder visualizar los datos, tanto como poder dar de alta los mismos. |
+
+## Restricciones del proyecto:
+| Límites y factores condicionantes que afectan a la ejecución del proyecto. |
+| :------------------------------------------------------------------------- |
+| No interactuamos con las máquinas de salud.                                |
