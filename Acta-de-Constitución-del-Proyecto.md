@@ -63,8 +63,8 @@
 ## Lista de Interesados Clave:
 | Mencionar los principales interesados del proyecto.                                                                                          |
 | :------------------------------------------------------------------------------------------------------------------------------------------- |
-* Estudiantes de salud
-* Estudiantes de bioingeniería
-* Profesores de salud
-* Nosotros
-* Algún patrocinador
+| * Estudiantes de salud                                                                                                                       |
+| * Estudiantes de bioingeniería                                                                                                               |
+| * Profesores de salud                                                                                                                        |
+| * Nosotros                                                                                                                                   |
+| * Algún patrocinador                                                                                                                         |
