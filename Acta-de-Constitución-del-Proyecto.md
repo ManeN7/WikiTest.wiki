@@ -24,3 +24,14 @@ Facilitar el estudio de señales para los estudiantes y profesores de carreras r
 | Escribir el nombre del Director de Proyecto (Project Manager) asignado, su responsabilidad y su nivel de autoridad.                          |
 | :------------------------------------------------------------------------------------------------------------------------------------------- |
 | El director del proyecto, Mateo Astudillo, estará encargado de organizar tiempos y entregables; además de la comunicación entre interesados. |
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d873314c-7fff-bec2-906c-15ab4c9b836d"><div dir="ltr" style="margin-left:0pt;" align="left">
+Definición de Requisitos del Proyecto: Describir los requerimientos funcionales, no funcionales, de calidad, etc., del proyecto.
+--
+
+
+</div></b><!--EndFragment-->
+</body>
+</html>
