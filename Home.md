@@ -17,12 +17,3 @@ Welcome to the WikiTest wiki!
 | **Necesidades del Cliente:** Motivo, problema o deseo que impulsa el trabajo del proyecto.                    |
 | :-------------------------------------------------------------------------------------------------------------|
 |Los estudiantes de carreras de salud deben poder visualizar los datos, tanto como poder dar de alta los mismos.|
-
-| Main Header Cell||||
-| Sub Header Cell || Sub Header Cell ||
-| Name | Name | Name | Name |
-| --- | --- | --- | --- |
-| Cell | Cell | Cell | Cell |
-| Cell | Cell | Cell | Cell |
-| Cell | Cell | Cell | Cell |
-| Cell | Cell | Cell | Cell |
