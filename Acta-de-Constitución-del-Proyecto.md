@@ -42,3 +42,9 @@
 | <ins>Descripción de alto nivel</ins>: El proyecto “Nombre del proyecto” consiste en desarrollar una plataforma digital que permita a los usuarios la carga, el análisis y la dada de alta de distintas señales de interés para los mencionados usuarios.  |
 | <ins>Límites</ins>:                                                                                                                          |
 | <ins>Entregables clave</ins>: <br> Sistema de altas y bajas <br> Seguridad                                                                   |
+
+## Riesgos Generales del Proyecto:
+| Describir los riesgos generales del proyecto.                                                                                                |
+| :------------------------------------------------------------------------------------------------------------------------------------------- |
+| (R001) Confidencialidad                                                                                                                      |
+| (R002) Complejidad                                                                                                                           |
