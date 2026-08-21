@@ -25,26 +25,8 @@ Facilitar el estudio de señales para los estudiantes y profesores de carreras r
 | :------------------------------------------------------------------------------------------------------------------------------------------- |
 | El director del proyecto, Mateo Astudillo, estará encargado de organizar tiempos y entregables; además de la comunicación entre interesados. |
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d873314c-7fff-bec2-906c-15ab4c9b836d"><div dir="ltr" style="margin-left:0pt;" align="left">
-Definición de Requisitos del Proyecto: Describir los requerimientos funcionales, no funcionales, de calidad, etc., del proyecto.
---
-
-
-</div></b><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9257cb93-7fff-0a46-af43-556b121bc501"><div dir="ltr" style="margin-left:0pt;" align="left">
-Concepto | Objetivos | Criterio de Éxito
--- | -- | --
-Subida de datos |   |  
-Bajada de datos |   |  
-Protección y seguridad |   |  
-
-</div></b><!--EndFragment-->
-</body>
-</html>
+## Definición de Requisitos del Proyecto:
+| Describir los requerimientos funcionales, no funcionales, de calidad, etc., del proyecto.                                                    |
+| :------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Facilidad de uso.                                                                                                                         |
+| 2. Que sea responsive.                                                                                                                       |
