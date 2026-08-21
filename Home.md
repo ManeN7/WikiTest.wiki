@@ -11,3 +11,7 @@ Welcome to the WikiTest wiki!
 | 1. Subida de Datos                                       |
 | 2. Bajada de Datos                                       |
 | 3. Proteccion y seguridad                                |
+
+| **Necesidades del Cliente:** Motivo, problema o deseo que impulsa el trabajo del proyecto.                    |
+| :-------------------------------------------------------------------------------------------------------------|
+|Los estudiantes de carreras de salud deben poder visualizar los datos, tanto como poder dar de alta los mismos.|
