@@ -48,3 +48,23 @@
 | :------------------------------------------------------------------------------------------------------------------------------------------- |
 | (R001) Confidencialidad                                                                                                                      |
 | (R002) Complejidad                                                                                                                           |
+
+## Cronograma de Hitos del Proyecto:
+| Mencionar a todos los hitos de manera cronológica, colocando sus fechas programadas de inicio a fin.                                         |
+| :------------------------------------------------------------------------------------------------------------------------------------------- |
+| Inicio del proyecto -> Alguna fecha                                                                                                          |
+| Visualizar señales -> Alguna fecha                                                                                                           |
+
+## Recursos Financieros del Proyecto:
+| Mencionar los recursos financieros asignados al proyecto.                                                                                    |
+| :------------------------------------------------------------------------------------------------------------------------------------------- |
+| Plataformas gratuitas y/o a decidir.                                                                                                         |
+
+## Lista de Interesados Clave:
+| Mencionar los principales interesados del proyecto.                                                                                          |
+| :------------------------------------------------------------------------------------------------------------------------------------------- |
+* Estudiantes de salud
+* Estudiantes de bioingeniería
+* Profesores de salud
+* Nosotros
+* Algún patrocinador
