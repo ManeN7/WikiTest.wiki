@@ -1,13 +1,12 @@
 ## Finalidad del Proyecto:
-**Describir el fin último, propósito general, u objetivo de nivel superior por el cual se ejecuta el proyecto, mencionando el enlace con programas, portafolios o estrategias de la organización.**
+**Describir el fin último, propósito general, u objetivo de nivel superior por el cual se ejecuta el proyecto, mencionando el enlace con programas, portafolios o estrategias de la organización.** <br>
 Facilitar el estudio de señales para los estudiantes y profesores de carreras relacionadas a la salud.
 
 ## Objetivos del Proyecto:
-| Describir los objetivos hacia los cuales se debe dirigir el trabajo del proyecto, definiendo los objetivos medibles del proyecto y los criterios de éxito asociados. |
-| :------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. Subida de Datos:                                                                                                                          |
-| 2. Bajada de Datos:                                                                                                                          |
-| 3. Protección y seguridad:                                                                                                                   |
+**Describir los objetivos hacia los cuales se debe dirigir el trabajo del proyecto, definiendo los objetivos medibles del proyecto y los criterios de éxito asociados.** <br>
+1. Subida de Datos:
+2. Bajada de Datos:
+3. Protección y seguridad:
 
 ## Necesidades del Cliente:
 | Motivo, problema o deseo que impulse el trabajo del proyecto.                                                                                |
