@@ -9,8 +9,8 @@ Welcome to the WikiTest wiki!
 | :---------------------------------------------------------------------------------------------------- |
 Facilitar el estudio de señales para los estudiantes y profesores de carreras relacionadas a la salud.
 
-
-| **Objetivos del Proyecto:** Describir los objetivos hacia los cuales se debe dirigir el trabajo del proyecto, definiendo los objetivos medibles del proyecto y los criterios de éxito asociados. |
+## Objetivos del Proyecto:
+| Describir los objetivos hacia los cuales se debe dirigir el trabajo del proyecto, definiendo los objetivos medibles del proyecto y los criterios de éxito asociados. |
 | :--------------------------------------------------------|
 | 1. Subida de Datos                                       |
 | 2. Bajada de Datos                                       |
