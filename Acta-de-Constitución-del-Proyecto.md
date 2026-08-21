@@ -35,3 +35,16 @@ Definición de Requisitos del Proyecto: Describir los requerimientos funcionales
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9257cb93-7fff-0a46-af43-556b121bc501"><div dir="ltr" style="margin-left:0pt;" align="left">
+Concepto | Objetivos | Criterio de Éxito
+-- | -- | --
+Subida de datos |   |  
+Bajada de datos |   |  
+Protección y seguridad |   |  
+
+</div></b><!--EndFragment-->
+</body>
+</html>
