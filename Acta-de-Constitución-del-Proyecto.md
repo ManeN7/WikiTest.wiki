@@ -6,11 +6,11 @@ Facilitar el estudio de señales para los estudiantes y profesores de carreras r
 ## Objetivos del Proyecto:
 | Describir los objetivos hacia los cuales se debe dirigir el trabajo del proyecto, definiendo los objetivos medibles del proyecto y los criterios de éxito asociados. |
 | :--------------------------------------------------------|
-| 1. Subida de Datos                                       |
-| 2. Bajada de Datos                                       |
-| 3. Proteccion y seguridad                                |
+| 1. Subida de Datos:                                      |
+| 2. Bajada de Datos:                                      |
+| 3. Protección y seguridad:                               |
 
 ## Necesidades del Cliente:
-| Motivo, problema o deseo que impulsa el trabajo del proyecto.                                                 |
+| Motivo, problema o deseo que impulse el trabajo del proyecto.                                                 |
 | :-------------------------------------------------------------------------------------------------------------|
 |Los estudiantes de carreras de salud deben poder visualizar los datos, tanto como poder dar de alta los mismos.|
